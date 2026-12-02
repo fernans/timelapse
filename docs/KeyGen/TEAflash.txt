@@ -1,0 +1,93 @@
+
+
+The code that follows is an implementation of TEA for Macromedia 
+Flash MX Actionscript. It works well in versions 6 and 7 (MX and
+MX2004) but I'm uncertain of compatibility with earlier versions.
+
+I invite you to email me with any questions regarding the port.
+Also, I license a proprietary implementation of TEA for Flash and
+PHP,
+
+        Patrick Bay
+        patrickbay@sympatico.ca
+
+P.S. It should be noted that, although I list the input as being
+2 bytes, an input of two 32-bit values (words) has proven just as
+valid. 
+
+Actionscript follows:
+
+//--------------------------------------------------------------
+//Function: enc
+//Version: 1.0
+//Version Date: Tuesday, July 27, 2004
+//Description: 
+//                        Encrypts two data bytes using the 128 bit key and returns the 
+//                        encrypted 64-bit string as 2 32-bit words.
+//
+//Parameters: 
+//                        data1 (byte) : The first byte of the plaintext message.
+//                        data2 (byte) : The second byte of the plaintext message.
+//                        eKey1 to eKey3 (word) : Four bytes of the 128-bit encryption key.
+//
+//Parameter Type Checking: 
+//
+//Returns:
+//                        Array (2 bytes, 0-based) : Element 1 contains the first
+//                        encrypted byte and element 2 contains the second
+//                        encrypted byte.
+//
+//Notes: This is a private function.
+//--------------------------------------------------------------
+function enc(data1, data2, eKey1, eKey2, eKey3, eKey4) {
+        sum = 0;
+        y = data1;
+        z = data2;
+        //Cipher algorithm
+        for (n=0; n<=31; n++) {
+                sum += deltaNum;
+                y += ((z << 4)+eKey1) ^ (z+sum) ^ ((z >>> 5)+eKey2);
+                z += ((y << 4)+eKey3) ^ (y+sum) ^ ((y >>> 5)+eKey4);
+        }
+        returnData = new Array();
+        returnData[0] = y;
+        returnData[1] = z;
+        return returnData;
+}
+//--------------------------------------------------------------
+//Function: dec
+//Version: 1.0
+//Version Date: Tuesday, July 27, 2004
+//Description: 
+//                        Decrypts two data bytes using the 128 bit key and returns the 
+//                        decrypted 64-bit string as 2 32-bit words.
+//
+//Parameters: 
+//                        data1 (byte) : The first byte of the cipher string.
+//                        data2 (byte) : The second byte of the cipher string.
+//                        eKey1 to eKey3 (byte) : Four bytes of the 128-bit encryption key.
+//
+//Parameter Type Checking: 
+//
+//Returns:
+//                        Array (2 bytes, 0-based) : Element 1 contains the first decrypted byte
+//                        and element 2 contains the second
+//                        decrypted byte.
+//
+//Notes: This is a private function.
+//--------------------------------------------------------------
+function dec(data1, data2, eKey1, eKey2, eKey3, eKey4) {
+        y = data1;
+        z = data2;
+        sum = 0x0C6EF3720;
+        for (n=0; n<=31; n++) {
+                z -= ((y << 4)+eKey3) ^ (y+sum) ^ ((y >>> 5)+eKey4);
+                y -= ((z << 4)+eKey1) ^ (z+sum) ^ ((z >>> 5)+eKey2);
+                sum -= deltaNum;
+        }
+        returnData = new Array();
+        returnData[0] = y;
+        returnData[1] = z;
+        return returnData;
+}
+

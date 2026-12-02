@@ -1,0 +1,7 @@
+lib/OpenMoco/Interface/TimeLapse.pm
+Makefile.PL
+CHANGELOG
+MANIFEST
+examples/test.pl
+examples/stop.pl
+examples/move_right.pl

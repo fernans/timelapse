@@ -1,0 +1,6 @@
+debug true
+help sleep
+# ayuda
+sleep 2
+clear
+debug false

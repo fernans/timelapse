@@ -1,0 +1,24 @@
+# 0.03
+
+* Added support for shoot now serial command
+* Added support for backlash adj serial command
+* Added success/fail serial response handling
+* Added support for noop serial command
+* Added support for motor kill (sleep function
+* Added support for serial status requests/bi-directional communication
+* Added support for focus high with shutter option (for nikon andother cameras)
+* Added support for all shot repeat cycle commands
+* Added support for new action type (move now)
+* Added support for stepper control (min/max step rate) via serial api
+* Added support for ramp now command
+* Modified to support new action types
+* Added exp_mod function
+* Extended size/count of keyframes pursuant to engine version 0.82
+* Extended motor count to 4, relative to engine version 0.82
+
+
+# 0.02
+
+* Added 'enable', 'disable', and 'home' set_motor() types.
+* Added motor_home(), move_motor() methods
+

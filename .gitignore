@@ -1,0 +1,48 @@
+# OS and editor metadata
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.log
+*.pif
+
+# Local IDE metadata (Flash Builder / Eclipse)
+docs/FSKModem/.actionScriptProperties
+docs/FSKModem/.project
+docs/FSKModem/.settings/
+
+# Local Flash shared-object shortcut containing a local user path
+dev/TimeLapseApp.sol.lnk
+
+# Older development snapshot / reference copy
+dev/northcode/
+
+# Packaged AIR output (source projects and prebuilt executables remain tracked)
+dev/TimeLapseConsole.app/
+dev/TimeLapseConsole.app.rar
+
+# Perl build output
+soft/Software_Motiontimer/004motiontimer/blib/
+soft/Software_Motiontimer/SerialPort/blib/
+soft/Software_Motiontimer/004motiontimer/pm_to_blib
+soft/Software_Motiontimer/SerialPort/pm_to_blib
+soft/Software_Motiontimer/004motiontimer/Makefile
+soft/Software_Motiontimer/SerialPort/Makefile
+soft/Software_Motiontimer/004motiontimer/NMAKE.ERR
+soft/Software_Motiontimer/SerialPort/nomake_install
+soft/Software_Motiontimer/SerialPort/nomake_test
+
+# Bundled third-party Arduino IDE toolchains and installers
+arduino_sketches/arduino-0022/
+arduino_sketches/arduino-1.0/
+soft/arduino-0021/
+soft/arduino-0023/
+soft/arduino-1.0/
+soft_arduino/arduino-1.0/
+soft/arduino-0021.zip
+soft/arduino-0023.zip
+soft/arduino-1.0-windows.zip
+soft_arduino/arduino-1.0-windows.zip
+soft/strawberry-perl-5.12.3.0.msi

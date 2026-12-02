@@ -1,0 +1,16 @@
+<parser>
+  <aliases>
+	<alias name="h" command="help" />
+	<alias name="?" command="help" />
+  </aliases>
+  <commands>
+    <command name="sleep">
+	<parameters>
+	</parameters>
+	<stream>
+		<cb value="1" />
+		<db1 value="" />
+	</stream>
+    </command>
+  </commands>
+</parser>

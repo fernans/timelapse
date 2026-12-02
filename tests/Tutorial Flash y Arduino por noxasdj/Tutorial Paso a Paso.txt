@@ -1,0 +1,57 @@
+{\rtf1\ansi\ansicpg1252\cocoartf949\cocoasubrtf540
+{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fnil\fcharset0 LucidaGrande;}
+{\colortbl;\red255\green255\blue255;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww9000\viewh8400\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\ql\qnatural\pardirnatural
+
+\f0\fs24 \cf0 \
+MINI TUTORIAL FLASH-ARDUINO!!!!!  @ por NoXaS dJ @\
+\
+Este tutorial esta hecho para usuarios que usan MAC OS X, aunque puede ser de suma referencia para usuarios de linux  y windows.\
+\
+\
+Tenemos 3 carpetas ( la 1, es el codigo del arduino, la 2 es el servidor proxy, la 3 es el ejemplo en flash).\
+\
+1- Entra en la carpeta "1- Flash_led_arduino" y abre el archivo "Flash_led_arduino.pde" con arduino. \
+\
+2- Sube el codigo a arduino.\
+\
+3- Vete a tools->SerialPort y apuntate el segundo que es algo parecido a \
+"/dev/cu.usbserial-A6006328". Supongo el que numero final variara un poco.\
+\
+4- Cierra Arduino.\
+\
+5- Vete a la carpeta "2-Servidorproxy".\
+\
+6- Abre el archivo "serproxy.cfg" con el text edit.\
+\
+7- Baja hasta el final del archivo y escribe lo que te has apuntado en el paso 3.\
+\
+8- Guarda el archivo.\
+\
+9 - Cierra el archivo.\
+\
+10- Abre el serproxy.\
+\
+11- Minimiza el archivo serproxy.\
+\
+12- Para provar el codigo, pon un led conectado en el pin 12 y al GND que esta al lado.\
+\
+12- Abre la carpeta "3-Ejemplo Flash_Leds"\
+\
+13- Abre el archivo "
+\f1 flash_leds_arduino.fla"\
+\
+14- Publicalo " comando + enter".\
+\
+15- Dale al boton ON del LED 12. El led se deberia encender. SI le das al OFF se deberia Apagar.\
+\
+El codigo ActionScript esta explicado para entender que es lo que hace.\
+\
+\
+Mucha suerte!\
+
+\f0 \
+\
+\
+}

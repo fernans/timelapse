@@ -1,0 +1,4 @@
+port COM1
+c
+sleep 3
+

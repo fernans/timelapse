@@ -1,0 +1,38 @@
+ Instrucciones para instalar el perl, la librería de control del puerto serie para perl, el programa de la consola y la librería motiontimer5.pl
+
+1.  Download and install strawberry perl from http://motiontimer.com/software/strawberry-perl-5.12.3.0.msi
+2.  Restart your computer
+3.  Open a "command com" window or msdos window (start -> find -> cmd or start -> execute -> cmd)
+4.  Type "cpan Wx" (caution : all the sentences are case sensitive) press enter and wait until the instalation finish,
+     it may take up two hours.
+5.  Restart your computer again
+6.  Download and uncompress http://motiontimer.com/software/software-motiontimer.zip
+7.  Copy folder named "SerialPort" from where you have uncompressed it to "C:/"
+8.  Copy folder named "004motiontimer" from where you have uncompressed it to "C:/"
+9.  Copy files named "console", "slim-help" and "motiontimer.txt" from where you have uncompressed it to your desktop
+10. Open a command com window (see step 3).
+11. Type "cd c:/" and press enter, type "cd SerialPort" and press enter.
+12. Type "perl Makefile.PL" and press enter.
+13. Type "dmake" and press enter.
+14. Type "dmake install" and press enter.
+15. Type "cd c:/" and press enter, type "cd 004motiontimer" and press enter.
+16. Type "perl Makefile.PL" and press enter.
+17. Type "dmake" and press enter.
+18. Type "dmake install" and press enter.
+19. Close console.
+20. Connect a usb cable from the motiontimer's black-box to your computer.
+21. Install the necessary drivers for your motiontimer. Drivers are located inside the uncompressed folder at step 6,
+     in "/drivers" or in "/drivers/FTDI_USB_Drivers"
+     When you have installed the drivers correctly, the system informs you wich serial port assings to your motiontimer. If
+     it does not happen visit your "device manager" :
+        Open Device Manager by double-clicking the System icon in the Control Panel , and selecting Device Manager . It is
+        also accessible by right-clicking My Computer , Properties , then selecting the Device Manager, or go to
+        Windows start menu and search for Windows’ “Device Manager” utility. Expand the “Ports (COM & LPT) ” section.
+23. Edit file named "motiontimer.txt" and modify the first line that says "port com3" to adapt it to the com port
+     used by your motiontimer as seen in the step above.
+24. Close Device Manager.
+25. Double-click in the icon named "console" in your desktop. It opens the interface between your computer and
+     the  motiontimer.
+26  Type "load motiontimer.txt"
+
+it's done
